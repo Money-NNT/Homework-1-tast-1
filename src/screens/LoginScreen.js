@@ -57,6 +57,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: '#c11cb0ff',
     borderRadius: 25, // Bo tròn nhiều hơn
+    
     paddingHorizontal: 20,
     paddingVertical: 14,
     fontSize: 16,
