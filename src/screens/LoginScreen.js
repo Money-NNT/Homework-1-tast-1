@@ -55,7 +55,7 @@ const styles = StyleSheet.create({
   input: { // Style cho ô Email
     backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#b818a8ff',
+    borderColor: '#c11cb0ff',
     borderRadius: 25, // Bo tròn nhiều hơn
     paddingHorizontal: 20,
     paddingVertical: 14,
